@@ -1,0 +1,11 @@
+* text=auto
+*.cs text eol=crlf
+*.csproj text eol=crlf
+*.manifest text eol=crlf
+*.ps1 text eol=crlf
+*.pdf binary
+*.zip binary
+*.exe binary
+*.chm binary
+third_party/** binary
+drivers/** binary

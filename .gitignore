@@ -1,0 +1,15 @@
+**/bin/
+**/obj/
+dist/
+.vs/
+.vscode/
+*.pdb
+*.user
+*.suo
+**/mixer.json
+**/audio-health.json
+**/cable-session.json
+**/cable-session.log
+**/diagnostico.json
+**/snapshot*.json
+**/inventario*.json
